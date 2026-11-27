@@ -1,0 +1,16 @@
+{
+  "identifier": "simplelisten",
+  "name": "SimpleListen",
+  "version": "1.0.0",
+  "author": "Creafex Lab",
+  "authorUrl": "https://creafexlab.com/",
+  "description": "Turn articles, newsletters, notes, and finished AI answers into episodes in a personal podcast feed.",
+  "homepage": "https://simplelisten.com/",
+  "cloudEndpoint": "https://simplelisten.com/mcp",
+  "tags": [
+    "text to speech",
+    "personal podcast",
+    "audio",
+    "mcp"
+  ]
+}
