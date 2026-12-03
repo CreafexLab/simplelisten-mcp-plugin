@@ -1,0 +1,10 @@
+{
+  "name": "simplelisten",
+  "version": "1.0.0",
+  "description": "Turn articles, newsletters, notes, and finished AI answers into episodes in a personal podcast feed.",
+  "mcpServers": {
+    "simplelisten": {
+      "httpUrl": "https://simplelisten.com/mcp"
+    }
+  }
+}
