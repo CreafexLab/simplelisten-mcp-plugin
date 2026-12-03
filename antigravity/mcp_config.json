@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simplelisten": {
+      "url": "https://simplelisten.com/mcp",
+      "oauth": {}
+    }
+  }
+}
