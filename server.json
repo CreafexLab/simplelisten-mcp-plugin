@@ -3,7 +3,7 @@
   "name": "io.github.CreafexLab/simplelisten",
   "title": "SimpleListen",
   "description": "Turn articles, newsletters, notes, and finished AI answers into episodes in a personal podcast feed.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://simplelisten.com/",
   "repository": {
     "url": "https://github.com/CreafexLab/simplelisten-mcp-plugin",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://simplelisten.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://simplelisten.com/icons/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
     }
   ]
 }
